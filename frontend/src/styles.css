@@ -1,0 +1,278 @@
+:root {
+  --hms-primary: #0d6e78;
+  --hms-secondary: #e8f6f8;
+  --hms-accent: #f4a261;
+  --hms-surface: #ffffff;
+  --hms-border: #d7e7ea;
+  --hms-text: #17313a;
+}
+
+body {
+  background:
+    radial-gradient(circle at top left, rgba(232, 246, 248, 0.95), rgba(232, 246, 248, 0) 35%),
+    linear-gradient(180deg, #f7fbfc 0%, #eef7f8 100%);
+  color: var(--hms-text);
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.page-shell {
+  padding: 2rem 0 3rem;
+}
+
+.brand-card,
+.panel-card {
+  background: var(--hms-surface);
+  border: 1px solid var(--hms-border);
+  border-radius: 1rem;
+  box-shadow: 0 18px 40px rgba(13, 110, 120, 0.08);
+}
+
+.brand-pill {
+  background: rgba(13, 110, 120, 0.1);
+  color: var(--hms-primary);
+  border-radius: 999px;
+  display: inline-flex;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.35rem 0.75rem;
+}
+
+.section-title {
+  color: var(--hms-primary);
+  font-weight: 700;
+}
+
+.status-badge {
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.7rem;
+  text-transform: capitalize;
+}
+
+.status-booked {
+  background: rgba(13, 110, 120, 0.12);
+  color: #0b5960;
+}
+
+.status-completed {
+  background: rgba(46, 125, 50, 0.12);
+  color: #2e7d32;
+}
+
+.status-cancelled {
+  background: rgba(198, 40, 40, 0.12);
+  color: #c62828;
+}
+
+.status-processing {
+  background: rgba(13, 110, 120, 0.12);
+  color: #0b5960;
+}
+
+.status-failed {
+  background: rgba(198, 40, 40, 0.12);
+  color: #c62828;
+}
+
+.table-responsive {
+  border-radius: 0.9rem;
+}
+
+.navbar-hms {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--hms-border);
+}
+
+.profile-trigger {
+  align-items: center;
+  border: 0;
+  display: inline-flex;
+  padding: 0;
+}
+
+.profile-trigger::after {
+  margin-left: 0.45rem;
+}
+
+.profile-avatar {
+  align-items: center;
+  background: linear-gradient(135deg, var(--hms-primary), #3bb4ad);
+  border-radius: 50%;
+  color: #fff;
+  display: inline-flex;
+  font-size: 0.85rem;
+  font-weight: 700;
+  height: 2.4rem;
+  justify-content: center;
+  width: 2.4rem;
+}
+
+.hero-panel {
+  background: linear-gradient(135deg, rgba(13, 110, 120, 0.98), rgba(37, 167, 164, 0.88));
+  color: white;
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.landing-shell {
+  padding: 1.5rem 0 3.5rem;
+}
+
+.landing-hero {
+  background:
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.18), transparent 30%),
+    linear-gradient(135deg, #0b6670 0%, #11848e 52%, #27a9a2 100%);
+  border-radius: 1.75rem;
+  color: #fff;
+  padding: 2.5rem;
+  position: relative;
+  box-shadow: 0 24px 60px rgba(11, 102, 112, 0.22);
+}
+
+.landing-title {
+  font-size: clamp(2.4rem, 5vw, 4.2rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+}
+
+.landing-text {
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 1.05rem;
+  max-width: 40rem;
+}
+
+.landing-stat {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 1.1rem;
+  padding: 1rem;
+}
+
+.landing-stat-value {
+  font-size: 1.3rem;
+  font-weight: 800;
+}
+
+.landing-stat-label {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.88rem;
+}
+
+.landing-visual {
+  min-height: 25rem;
+  position: relative;
+}
+
+.landing-visual-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 1.3rem;
+  box-shadow: 0 20px 35px rgba(7, 44, 48, 0.18);
+  color: #fff;
+  padding: 1.25rem;
+  position: absolute;
+  width: min(18rem, 100%);
+}
+
+.landing-visual-card p {
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 0.95rem;
+}
+
+.card-a {
+  left: 0;
+  top: 1rem;
+}
+
+.card-b {
+  right: 1rem;
+  top: 6rem;
+}
+
+.card-c {
+  left: 3rem;
+  top: 15rem;
+}
+
+.landing-info-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.landing-info-card:hover {
+  box-shadow: 0 22px 42px rgba(13, 110, 120, 0.12);
+  transform: translateY(-4px);
+}
+
+.landing-icon {
+  align-items: center;
+  background: linear-gradient(135deg, #0d6e78, #39a8a0);
+  border-radius: 0.9rem;
+  color: white;
+  display: inline-flex;
+  font-size: 1.05rem;
+  font-weight: 800;
+  height: 3rem;
+  justify-content: center;
+  width: 3rem;
+}
+
+.landing-check-card {
+  background: #f6fbfb;
+  border: 1px solid #dbeef0;
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+.landing-side-panel {
+  background:
+    linear-gradient(180deg, rgba(244, 162, 97, 0.28), rgba(255, 255, 255, 0.65)),
+    #fff7ef;
+  border: 1px solid #f2dac2;
+  border-radius: 1.5rem;
+  padding: 2rem;
+  box-shadow: 0 18px 36px rgba(244, 162, 97, 0.14);
+}
+
+.mini-label {
+  color: #5f7a80;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+@media (max-width: 767.98px) {
+  .page-shell {
+    padding: 1rem 0 2rem;
+  }
+
+  .hero-panel {
+    padding: 1.5rem;
+  }
+
+  .landing-shell {
+    padding: 1rem 0 2.5rem;
+  }
+
+  .landing-hero {
+    border-radius: 1.25rem;
+    padding: 1.5rem;
+  }
+
+  .landing-visual {
+    min-height: auto;
+  }
+
+  .landing-visual-card {
+    margin-bottom: 1rem;
+    position: static;
+    width: 100%;
+  }
+}
